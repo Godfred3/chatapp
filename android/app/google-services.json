@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "132428281438",
+    "project_id": "uni-chat-ebe0b",
+    "storage_bucket": "uni-chat-ebe0b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:132428281438:android:264c204acf0e7ecd1566cf",
+        "android_client_info": {
+          "package_name": "com.example.chatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXSNJXlQ3HFDgzPYD-aC6nTS4B8vMYAMg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:132428281438:android:95c0f33dad5c60ee1566cf",
+        "android_client_info": {
+          "package_name": "com.godfred.uni_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXSNJXlQ3HFDgzPYD-aC6nTS4B8vMYAMg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
